@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>K.N. Bakers &amp; Gifts | Fresh cakes, sweets and gifts</title>
+  <meta name="description" content="K.N. Bakers &amp; Gifts: fresh cakes and pastries, chocolates, sweets, snacks and gift boxes. Order by WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="wordmark" href="#top" aria-label="K.N. Bakers, home">K.N. Bakers<span>&amp; Gifts</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#top">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Our Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-gold nav-cta" href="#products" data-order="general">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <h1>Cakes from the counter, sweets for the occasion.</h1>
+        <div class="hero-side">
+          <p>K.N. Bakers &amp; Gifts is a neighbourhood bakery and gift shop. Pick up a fresh cake or pastry, a box of mithai, chocolates for a birthday, or a hamper for a festival, all from one counter.</p>
+          <div class="actions">
+            <a class="btn btn-dark" href="#products" data-order="general">Order Now</a>
+            <a class="btn btn-line" href="#products">See what we sell</a>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/shopfront.jpg" alt="K.N. Bakers &amp; Gifts shopfront with a glass cake counter on the left and a 'Fresh baked daily' board" width="1600" height="643" fetchpriority="high">
+        <figcaption class="wrap">Our shop front. Cake counter on the left, gifts and sweets inside.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="wrap about-grid">
+        <figure class="owner">
+          <img src="assets/owner.jpg" alt="The owner of K.N. Bakers standing behind the counter" width="800" height="1103" loading="lazy">
+          <figcaption>[Owner name], owner</figcaption>
+        </figure>
+        <div class="about-text">
+          <h2>A small shop that keeps the counter full.</h2>
+          <p>K.N. Bakers &amp; Gifts is where the neighbourhood comes for birthday cakes, pastries, festival sweets and last-minute gifts. The cake counter stands at the front, with shelves of chocolates, boxed sweets and snacks inside.</p>
+          <p>We keep the idea simple: bake fresh, stock things people actually ask for, and be easy to reach when you need a cake for tomorrow.</p>
+          <dl class="facts">
+            <div><dt>Fresh</dt><dd>Cakes and pastries are baked for the day. [Edit: add baking times]</dd></div>
+            <div><dt>Made to order</dt><dd>Tell us the flavour, size and message. [Edit: add notice period]</dd></div>
+            <div><dt>Gifts</dt><dd>Chocolate boxes, sweets and festive hampers, ready to hand over.</dd></div>
+          </dl>
+          <p class="editable-note">Founding year, family story and bakery details: [Edit: add after speaking with the owner].</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Our Products</h2>
+          <p>Photographs are from our shop. Prices are placeholders until the owner confirms them.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="cakes" aria-pressed="false">Cakes &amp; Pastries</button>
+          <button class="chip" data-filter="chocolates" aria-pressed="false">Chocolates</button>
+          <button class="chip" data-filter="sweets" aria-pressed="false">Sweets &amp; Snacks</button>
+          <button class="chip" data-filter="gifts" aria-pressed="false">Gift Boxes</button>
+        </div>
+
+        <ul class="product-grid" id="productGrid">
+          <li class="product" data-category="cakes">
+            <img src="assets/cake-chocolate.jpg" alt="Chocolate cake with cream rosettes on a plate" loading="lazy" width="800" height="314">
+            <div class="p-body">
+              <h3>Chocolate Cake</h3>
+              <p>Dark chocolate glaze with cream rosettes. Whole cake or by the piece.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Chocolate Cake">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="cakes">
+            <img src="assets/cake-pastry.jpg" alt="Slices of vanilla pastry topped with cream and cherries" loading="lazy" width="800" height="424">
+            <div class="p-body">
+              <h3>Vanilla Pastry</h3>
+              <p>Soft sponge, whipped cream and a cherry on top. Good for a quick treat.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Vanilla Pastry">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="cakes">
+            <img src="assets/cake-mousse.jpg" alt="Round mousse-style cake on a cake board" loading="lazy" width="800" height="365">
+            <div class="p-body">
+              <h3>Custom Cake</h3>
+              <p>Tell us the occasion, flavour and message and we will quote a price. [Edit: sizes and notice]</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Custom Cake">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="chocolates">
+            <img src="assets/chocolate-fridge.jpg" alt="Fridge stocked with chocolate bars on lit shelves" loading="lazy" width="640" height="870">
+            <div class="p-body">
+              <h3>Chocolate Bars</h3>
+              <p>Milk, silk and dark bars from the chilled shelf, kept cool for you.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Chocolate Bars">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="gifts chocolates">
+            <img src="assets/gift-boxes.jpg" alt="Boxed chocolate assortments on a shelf" loading="lazy" width="1000" height="654">
+            <div class="p-body">
+              <h3>Chocolate Gift Boxes</h3>
+              <p>Ready-wrapped assortments for birthdays, thank-yous and visits.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Chocolate Gift Boxes">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="gifts">
+            <img src="assets/festive-boxes.jpg" alt="Festive red and pink gift boxes on a shelf" loading="lazy" width="980" height="240">
+            <div class="p-body">
+              <h3>Festive Boxes</h3>
+              <p>Decorated boxes for Diwali and other festivals, easy to carry and give.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Festive Boxes">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="sweets gifts">
+            <img src="assets/mithai.jpg" alt="Boxes of soan papdi and gulab jamun tins" loading="lazy" width="900" height="360">
+            <div class="p-body">
+              <h3>Soan Papdi &amp; Gulab Jamun</h3>
+              <p>Boxed Indian sweets for family gatherings and festival gifting.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Soan Papdi and Gulab Jamun">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="sweets">
+            <img src="assets/namkeen.jpg" alt="Pouches of namkeen and mixtures" loading="lazy" width="1000" height="320">
+            <div class="p-body">
+              <h3>Namkeen &amp; Mixtures</h3>
+              <p>Navratan, nut cracker, aloo bhujia and more for tea-time.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Namkeen and Mixtures">Order</button></div>
+            </div>
+          </li>
+          <li class="product" data-category="sweets">
+            <img src="assets/candy.jpg" alt="Shelves of toffees, candies and wrapped sweets" loading="lazy" width="1000" height="650">
+            <div class="p-body">
+              <h3>Toffees &amp; Candies</h3>
+              <p>Loose and packed candies, toffees and eclairs by the packet.</p>
+              <div class="p-foot"><span class="price" title="Edit this price in index.html">₹ ___</span><button class="btn btn-small" data-order="Toffees and Candies">Order</button></div>
+            </div>
+          </li>
+        </ul>
+        <p class="empty" id="emptyMsg" hidden>Nothing in this category yet. Choose another one above.</p>
+      </div>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="section featured" aria-labelledby="featTitle">
+      <div class="wrap">
+        <h2 id="featTitle">From the counter this week</h2>
+        <article class="feature">
+          <img src="assets/cake-counter.jpg" alt="The cake counter with chocolate cake, pastries and mousse cakes" loading="lazy" width="1200" height="540">
+          <div>
+            <h3>Cakes, pastry slices and mousse cakes</h3>
+            <p>The glass counter holds whole cakes and single slices, so you can buy one piece or order a full cake for the table. Stock changes through the day, so call or message to check what is available.</p>
+            <button class="btn btn-dark" data-order="Cake from the counter">Ask about today's cakes</button>
+          </div>
+        </article>
+        <article class="feature flip">
+          <img src="assets/mithai.jpg" alt="Soan papdi boxes and gulab jamun tins" loading="lazy" width="900" height="360">
+          <div>
+            <h3>Sweets for festival gifting</h3>
+            <p>Soan papdi, gulab jamun and festive chocolate boxes, packed and ready before the occasion. Ask us to put a few together as one gift.</p>
+            <button class="btn btn-dark" data-order="Festival sweets gift">Plan a gift</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Gallery</h2>
+          <p>A look around the shop. Select a photo to enlarge it.</p>
+        </div>
+        <div class="masonry" id="galleryGrid">
+          <button class="g-item" data-caption="The shop front and cake counter"><img src="assets/shopfront.jpg" alt="Shop front of K.N. Bakers" loading="lazy"></button>
+          <button class="g-item" data-caption="Cakes and pastries in the glass counter"><img src="assets/cake-counter.jpg" alt="Cakes and pastries in the counter" loading="lazy"></button>
+          <button class="g-item" data-caption="Chocolates from the chilled shelf"><img src="assets/chocolate-fridge.jpg" alt="Chocolate fridge" loading="lazy"></button>
+          <button class="g-item" data-caption="Soan papdi and gulab jamun"><img src="assets/mithai.jpg" alt="Boxed sweets" loading="lazy"></button>
+          <button class="g-item" data-caption="Chocolate gift boxes"><img src="assets/gift-boxes.jpg" alt="Gift boxes" loading="lazy"></button>
+          <button class="g-item" data-caption="Toffees, candies and wrapped sweets"><img src="assets/candy.jpg" alt="Candy shelves" loading="lazy"></button>
+          <button class="g-item" data-caption="Vanilla pastry slices"><img src="assets/cake-pastry.jpg" alt="Pastry slices" loading="lazy"></button>
+          <button class="g-item" data-caption="Namkeen and mixtures"><img src="assets/namkeen.jpg" alt="Namkeen pouches" loading="lazy"></button>
+          <button class="g-item" data-caption="Custard powder and jelly mixes for home baking"><img src="assets/baking-mixes.jpg" alt="Custard and jelly mix boxes" loading="lazy"></button>
+        </div>
+      </div>
+      <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+        <button class="lb-close" id="lbClose" aria-label="Close photo">Close</button>
+        <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">Prev</button>
+        <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+        <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">Next</button>
+      </dialog>
+    </section>
+
+    <!-- WHY -->
+    <section class="section why">
+      <div class="wrap why-grid">
+        <h2>Why people stop by</h2>
+        <ol class="why-list">
+          <li><h3>Fresh from the counter</h3><p>Our board says "Fresh baked daily", and we keep to it. [Edit: add what is baked each morning]</p></li>
+          <li><h3>One stop for a celebration</h3><p>Cake, chocolates, sweets and a gift box in a single visit.</p></li>
+          <li><h3>Made your way</h3><p>Ask for a custom cake with your flavour, size and message. [Edit: add how many days ahead to order]</p></li>
+          <li><h3>Easy to order</h3><p>Message us on WhatsApp with what you need and when you will collect.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What customers say</h2>
+          <p class="sample-flag">Sample text for layout only. Replace with real customer feedback before publishing.</p>
+        </div>
+        <div class="quotes">
+          <blockquote>
+            <p>"[Sample] Customer comment about a cake or pastry goes here."</p>
+            <footer>[Customer name], [occasion]</footer>
+          </blockquote>
+          <blockquote>
+            <p>"[Sample] Customer comment about gifting or festival sweets goes here."</p>
+            <footer>[Customer name], [occasion]</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Visit or message us</h2>
+          <dl class="details">
+            <div><dt>Address</dt><dd>[Edit: shop address, area, city, PIN]</dd></div>
+            <div><dt>Phone</dt><dd><a href="#" id="phoneLink">[Edit: phone number]</a></dd></div>
+            <div><dt>Email</dt><dd>[Edit: email address]</dd></div>
+            <div><dt>Opening hours</dt><dd>[Edit: days and hours]</dd></div>
+          </dl>
+          <div class="map" id="mapBox">
+            <p>Google Maps location goes here. Paste the embed link into <code>CONFIG.mapEmbedUrl</code> in script.js.</p>
+          </div>
+        </div>
+
+        <form class="form" id="contactForm" novalidate>
+          <h3>Send an enquiry</h3>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="nameErr">
+            <p class="err" id="nameErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" required aria-describedby="phoneErr" placeholder="10-digit mobile number">
+            <p class="err" id="phoneErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="topic">What do you need?</label>
+            <select id="topic" name="topic" required aria-describedby="topicErr">
+              <option value="">Choose one</option>
+              <option>Birthday or custom cake</option>
+              <option>Pastries or cake pieces</option>
+              <option>Chocolates or gift box</option>
+              <option>Sweets for a festival</option>
+              <option>Something else</option>
+            </select>
+            <p class="err" id="topicErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="message">Details</label>
+            <textarea id="message" name="message" rows="4" required aria-describedby="msgErr" placeholder="Flavour, size, date you need it, message on the cake"></textarea>
+            <p class="err" id="msgErr" role="alert"></p>
+          </div>
+          <button class="btn btn-dark" type="submit" id="submitBtn">Send on WhatsApp</button>
+          <p class="form-note" id="formNote">This opens WhatsApp with your message filled in. Nothing is stored on this website.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-grid">
+      <div>
+        <a class="wordmark" href="#top">K.N. Bakers<span>&amp; Gifts</span></a>
+        <p>Fresh cakes, sweets and gifts.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#about">About Us</a>
+        <a href="#products">Our Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div>
+        <p>[Edit: address]</p>
+        <p>[Edit: phone]</p>
+        <p class="social"><a href="#" data-social="instagram">Instagram</a> <a href="#" data-social="facebook">Facebook</a></p>
+      </div>
+    </div>
+    <p class="wrap copy">&copy; <span id="year">2026</span> K.N. Bakers &amp; Gifts. Website built as a college project.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top" hidden>Top</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
